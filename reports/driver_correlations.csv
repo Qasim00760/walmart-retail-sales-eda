@@ -1,0 +1,7 @@
+factor,across_all_store_weeks,within_each_store
+Size,0.81,
+Total_MarkDown,0.439,0.106
+Temperature,-0.064,-0.079
+Fuel_Price,0.009,-0.033
+CPI,-0.073,0.002
+Unemployment,-0.106,-0.018
