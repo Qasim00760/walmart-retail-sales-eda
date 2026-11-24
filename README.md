@@ -2,7 +2,7 @@
 
 Exploratory data analysis of weekly sales from 45 Walmart stores between February 2010 and October 2012. It measures seasonality and holiday effects, compares store types and sizes, and tests whether temperature, fuel price, CPI, unemployment or markdowns move sales.
 
-**Live demo:** LIVE_DEMO_URL
+**Live demo:** https://mq-walmart-retail-sales-eda.streamlit.app/
 
 ![Weekly sales trend](reports/figures/weekly_sales_trend.png)
 
